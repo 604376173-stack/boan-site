@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOAN 博岸科技｜以 AI 创造，以 AI 经营，以 AI 赋能</title>
+<meta name="description" content="大连博岸科技有限公司（BOAN）是一家从一人公司起步的 AI 原生科技与商业创新公司。先在自身真实商业中验证 AI，再把验证过的方法交付给企业。">
+<meta name="theme-color" content="#0B202C">
+<meta property="og:title" content="BOAN 博岸科技">
+<meta property="og:description" content="Build with AI. Operate with AI. Amplify with AI. Nurture with Humanity.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B202C'/%3E%3Cpath d='M32 12l8 9H24z' fill='%23D5B16D'/%3E%3Cpath d='M25 21h14l4 31H21z' fill='%23F8F6F1'/%3E%3Cpath d='M8 56c10-7 20-7 30 0' stroke='%232A8F7E' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#0B202C;--ink-2:#12303F;--emerald:#2A8F7E;--emerald-l:#48A896;--gold:#D5B16D;--gold-l:#E6CB9B;--paper:#F8F6F1;--paper-2:#EFEBE2;--text:#16303C;--muted:#5C707A;--line:rgba(11,32,44,.12);--sans:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--serif:"Noto Serif SC","Songti SC","SimSun",Georgia,serif;--wrap:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:.01em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--emerald)}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold)}
+.section{padding:92px 0}
+.section-head{max-width:720px;margin-bottom:46px}
+.section-head h2{font-size:clamp(26px,3.4vw,40px);line-height:1.35;margin-top:16px}
+.section-head p{margin-top:18px;color:var(--muted);font-size:16.5px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,32,44,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(248,246,241,.09)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{display:block;width:16px;height:20px;flex:0 0 16px;opacity:.95}
+.brand .mark svg{width:100%;height:100%;display:block}
+.brand .wm{font-size:17px;font-weight:700;letter-spacing:.22em;color:#F8F6F1;line-height:1}
+.brand .cn{font-size:13px;letter-spacing:.18em;color:rgba(248,246,241,.72);padding-left:12px;border-left:1px solid rgba(248,246,241,.2)}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-size:14px;color:rgba(248,246,241,.72);letter-spacing:.06em;transition:color .25s}
+.nav-links a:hover{color:var(--gold-l)}
+.nav-cta{font-size:13.5px;padding:9px 20px;border-radius:999px;border:1px solid rgba(213,177,109,.5);color:var(--gold-l)!important;transition:background .25s,border-color .25s}
+.nav-cta:hover{background:rgba(213,177,109,.14);border-color:var(--gold)}
+@media (max-width:860px){.nav-links a:not(.nav-cta){display:none}.brand .cn{display:none}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 82% 18%,rgba(42,143,126,.2),transparent 62%),radial-gradient(700px 420px at 12% 88%,rgba(213,177,109,.1),transparent 60%),linear-gradient(168deg,#0B202C 0%,#0E2A38 46%,#0B202C 100%);color:var(--paper);padding:96px 0 0;display:flex;flex-direction:column;justify-content:center}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(1px 1px at 22% 22%,rgba(248,246,241,.9),transparent),radial-gradient(1px 1px at 68% 14%,rgba(248,246,241,.7),transparent),radial-gradient(1px 1px at 45% 40%,rgba(213,177,109,.8),transparent),radial-gradient(1px 1px at 88% 62%,rgba(248,246,241,.6),transparent),radial-gradient(1px 1px at 32% 72%,rgba(248,246,241,.5),transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:48px;align-items:center}
+.hero-copy .eyebrow{color:var(--gold-l)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(26px,3vw,37px);line-height:1.58;letter-spacing:.03em;margin:26px 0 0}
+.hero h1 em{font-style:normal;color:var(--gold-l)}
+.hero-sub{margin-top:24px;font-size:17px;line-height:1.9;color:rgba(248,246,241,.74);max-width:34em}
+.hero-en{margin-top:20px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(72,168,150,.95)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 30px;border-radius:999px;font-size:15px;letter-spacing:.04em;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn--gold{background:var(--gold);color:#231A0C;border:1px solid var(--gold)}
+.btn--gold:hover{background:var(--gold-l)}
+.btn--ghost{border:1px solid rgba(248,246,241,.28);color:rgba(248,246,241,.86)}
+.btn--ghost:hover{border-color:var(--emerald-l);color:#fff}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:baseline}
+.hero-art svg{width:100%;max-width:400px;height:auto}
+.beam{transform-origin:50% 28%;animation:sweep 9s ease-in-out infinite}
+@keyframes sweep{0%,100%{opacity:.55;transform:rotate(-3deg)}50%{opacity:.95;transform:rotate(3deg)}}
+.dots{opacity:.7;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:.85}}
+@media (prefers-reduced-motion:reduce){.beam,.dots{animation:none}}
+.hero-foot{position:relative;margin-top:88px;padding:22px 0;border-top:1px solid rgba(248,246,241,.12)}
+.hero-foot .wrap{display:flex;flex-wrap:wrap;gap:16px 42px;align-items:center;justify-content:space-between}
+.hero-foot .item{font-size:13px;color:rgba(248,246,241,.6);letter-spacing:.06em}
+.hero-foot .item strong{color:rgba(248,246,241,.9);font-weight:500}
+@media (max-width:900px){.hero{padding-top:56px}.hero h1{font-size:24px;line-height:1.62}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-art{order:-1}.hero-art svg{max-width:250px;opacity:.92}.hero-foot{margin-top:52px}}
+.about{background:var(--paper)}
+.about-lead{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.8;max-width:20em;color:var(--ink)}
+.about-lead b{color:var(--emerald);font-weight:600}
+.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:52px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px 28px;box-shadow:0 2px 10px rgba(11,32,44,.04);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(11,32,44,.1)}
+.card h3{font-size:17px}
+.card p{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.85}
+.card .num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.14em}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+.quote-band{margin-top:60px;padding:42px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote-band p{font-family:var(--serif);font-size:clamp(17px,2vw,21px);line-height:1.8;color:var(--ink-2);max-width:34em}
+.quote-band span{display:block;margin-top:14px;font-size:13px;color:var(--muted)}
+.biz{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+.biz-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.biz-card{position:relative;overflow:hidden;border-radius:20px;padding:44px 36px;border:1px solid var(--line);background:#fff;box-shadow:0 2px 12px rgba(11,32,44,.05);display:flex;flex-direction:column}
+.biz-card::after{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--emerald),var(--gold))}
+.biz-card--dark{background:var(--ink);border-color:rgba(248,246,241,.14);color:var(--paper)}
+.biz-card--dark .biz-desc,.biz-card--dark .biz-list li{color:rgba(248,246,241,.74)}
+.biz-tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--emerald)}
+.biz-card--dark .biz-tag{color:var(--gold-l)}
+.biz-card h3{font-size:clamp(22px,2.4vw,28px);margin-top:14px;line-height:1.4}
+.biz-desc{margin-top:14px;font-size:15.5px;color:var(--muted);line-height:1.85}
+.biz-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.biz-list li{position:relative;padding-left:20px;font-size:15px;color:var(--muted);line-height:1.7}
+.biz-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.biz-note{margin-top:auto;padding-top:24px;font-size:13px;color:var(--muted);border-top:1px dashed var(--line)}
+.biz-card--dark .biz-note{border-color:rgba(248,246,241,.2);color:rgba(248,246,241,.6)}
+@media (max-width:900px){.biz-grid{grid-template-columns:1fr}}
+.poam{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.poam-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:60px;align-items:center}
+.poam h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,40px);margin-top:16px;line-height:1.4}
+.poam h2 em{font-style:normal;color:var(--gold-l)}
+.poam p{margin-top:18px;color:rgba(248,246,241,.72);font-size:16px;line-height:1.9;max-width:32em}
+.poam .eyebrow{color:var(--emerald-l)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{font-size:13px;padding:7px 16px;border-radius:999px;border:1px solid rgba(248,246,241,.3);color:rgba(248,246,241,.9)}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:32px;font-size:13px;color:rgba(213,177,109,.95)}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:block}
+.pixel-sea{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;width:100%;max-width:360px;margin:0 auto}
+.pixel-sea span{aspect-ratio:1/1;border-radius:3px;background:rgba(248,246,241,.05)}
+.pixel-sea span.on-e{background:rgba(42,143,126,.55)}
+.pixel-sea span.on-g{background:rgba(213,177,109,.55)}
+.pixel-sea span.on-foam{background:rgba(248,246,241,.42)}
+@media (max-width:900px){.poam-grid{grid-template-columns:1fr;gap:40px}.pixel-sea{max-width:290px;order:-1}}
+.method{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:52px}
+.step{padding-top:26px;border-top:2px solid var(--line)}
+.step .no{font-family:var(--serif);font-size:13px;letter-spacing:.16em;color:var(--gold)}
+.step h3{font-size:19px;margin-top:10px}
+.step p{margin-top:12px;color:var(--muted);font-size:15px;line-height:1.85}
+.step em{font-style:normal;color:var(--emerald);font-weight:500}
+@media (max-width:860px){.steps{grid-template-columns:1fr;gap:26px}}
+.about-s{background:var(--paper-2)}
+.about-s-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:60px;align-items:start}
+.about-s h2{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.5}
+.about-s p{margin-top:18px;color:var(--muted);font-size:16px;line-height:1.9}
+.facts{margin-top:28px}
+.fact{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.fact span:first-child{flex:0 0 92px;color:var(--muted)}
+.fact span:last-child{color:var(--ink);font-weight:500}
+.sign{margin-top:32px;padding-left:20px;border-left:3px solid var(--emerald);font-family:var(--serif);font-size:17px;color:var(--ink-2);line-height:1.8}
+.mini-art{background:var(--ink);border-radius:20px;padding:38px 28px 0;overflow:hidden;display:flex;justify-content:center}
+.mini-art svg{width:100%;max-width:300px}
+@media (max-width:900px){.about-s-grid{grid-template-columns:1fr;gap:40px}}
+.contact{background:var(--ink);color:var(--paper);padding:92px 0 72px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:54px;align-items:start}
+.contact h2{font-family:var(--serif);font-size:clamp(23px,2.8vw,32px);line-height:1.5;margin-top:16px}
+.contact h2 em{font-style:normal;color:var(--gold-l)}
+.contact p{margin-top:18px;color:rgba(248,246,241,.72);font-size:16px;line-height:1.9;max-width:30em}
+.contact-list{margin-top:34px;display:grid;gap:18px}
+.c-item{display:flex;gap:16px;align-items:baseline;font-size:14.5px;color:rgba(248,246,241,.68)}
+.c-item b{flex:0 0 78px;font-weight:500;color:rgba(248,246,241,.45);letter-spacing:.08em;font-size:13px}
+.slot{display:inline-block;min-width:150px;padding:2px 12px;border-radius:6px;border:1px dashed rgba(213,177,109,.5);color:rgba(213,177,109,.9);font-size:13.5px}
+.contact .eyebrow{color:var(--emerald-l)}
+.contact-card{border:1px solid rgba(248,246,241,.16);border-radius:18px;padding:32px 30px;background:rgba(248,246,241,.03)}
+.contact-card h3{font-size:16px;color:var(--gold-l)}
+.contact-card ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.contact-card li{font-size:14.5px;color:rgba(248,246,241,.7);line-height:1.7;padding-left:18px;position:relative}
+.contact-card li::before{content:"—";position:absolute;left:0;color:var(--emerald-l)}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr;gap:40px}}
+.footer{background:#081821;color:rgba(248,246,241,.5);padding:30px 0 34px;border-top:1px solid rgba(248,246,241,.08)}
+.footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;font-size:12.5px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="BOAN 博岸科技">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 26 32" xmlns="http://www.w3.org/2000/svg"><path d="M13 1 L20 8 H6 Z" fill="#D5B16D"/><rect x="9.5" y="8" width="7" height="4" fill="#F8F6F1" opacity=".85"/><circle cx="13" cy="10" r="1.6" fill="#D5B16D"/><path d="M8.6 12 H17.4 L19.4 30 H6.6 Z" fill="#F8F6F1" opacity=".9"/><rect x="8.2" y="17" width="9.6" height="1.6" fill="#0B202C" opacity=".45"/><rect x="7.6" y="22.5" width="10.8" height="1.6" fill="#0B202C" opacity=".45"/></svg></span>
+      <span class="wm">BOAN</span>
+      <span class="cn">博岸科技</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#who">我们是谁</a>
+      <a href="#biz">业务</a>
+      <a href="#poam">泊岸</a>
+      <a href="#method">做法</a>
+      <a href="#about">关于</a>
+      <a class="nav-cta" href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">AI Native Company · 大连</span>
+      <h1>以 AI 创造，以 AI 经营，<br>以 AI 赋能，<em>以人为本，向善而行</em></h1>
+      <p class="hero-sub">BOAN 博岸科技是一家从一人公司起步的 AI 原生科技与商业创新公司。我们先把 AI 用在自己的真实生意里，验证它是否真的改善了质量、时间或成本；再把验证过的方法，做成可以交付给企业的产品与流程。</p>
+      <p class="hero-en">Build with AI · Operate with AI · Amplify with AI · Nurture with Humanity</p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="#biz">看看我们做什么</a>
+        <a class="btn btn--ghost" href="#contact">聊聊你的场景</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="beamRight" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D5B16D" stop-opacity=".55"/><stop offset="60%" stop-color="#D5B16D" stop-opacity=".14"/><stop offset="100%" stop-color="#D5B16D" stop-opacity="0"/></linearGradient>
+          <linearGradient id="beamLeft" x1="1" y1="0" x2="0" y2="0"><stop offset="0%" stop-color="#D5B16D" stop-opacity=".45"/><stop offset="100%" stop-color="#D5B16D" stop-opacity="0"/></linearGradient>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#D5B16D" stop-opacity=".42"/><stop offset="100%" stop-color="#D5B16D" stop-opacity="0"/></radialGradient>
+          <linearGradient id="towerFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F8F6F1" stop-opacity="1"/><stop offset="100%" stop-color="#F8F6F1" stop-opacity=".62"/></linearGradient>
+        </defs>
+        <circle cx="210" cy="122" r="96" fill="url(#glow)"/>
+        <g class="beam"><path d="M214 120 L416 82 L416 162 Z" fill="url(#beamRight)"/><path d="M206 120 L4 86 L4 156 Z" fill="url(#beamLeft)"/></g>
+        <g class="dots"><circle cx="74" cy="70" r="2" fill="#F8F6F1"/><circle cx="130" cy="46" r="1.5" fill="#D5B16D"/><circle cx="318" cy="48" r="1.7" fill="#F8F6F1"/><circle cx="366" cy="196" r="1.5" fill="#2A8F7E"/><circle cx="52" cy="214" r="1.5" fill="#F8F6F1"/></g>
+        <g fill="url(#towerFill)"><path d="M196 152 H224 L236 330 H184 Z"/><rect x="189" y="138" width="42" height="14" rx="3"/><rect x="196" y="110" width="28" height="28" rx="2"/><path d="M192 110 L210 82 L228 110 Z"/></g>
+        <g fill="#0B202C" opacity=".5"><rect x="191" y="184" width="38" height="8"/><rect x="189" y="228" width="42" height="8"/><rect x="187" y="272" width="46" height="8"/></g>
+        <path d="M204 330 V308 a6 6 0 0 1 12 0 V330 Z" fill="#0B202C" opacity=".6"/>
+        <circle cx="210" cy="124" r="6.5" fill="#D5B16D"/>
+        <path d="M152 332 q22 -22 58 -22 q36 0 58 22 q-28 14 -58 14 q-30 0 -58 -14z" fill="#16303C"/>
+        <path d="M34 352 c36 -24 68 8 104 -6 c36 -14 64 12 100 -2 c32 -12 60 10 92 -2 c14 -6 26 4 36 0" fill="none" stroke="#2A8F7E" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>
+        <path d="M62 382 c34 -18 64 6 96 -6 c34 -14 62 10 96 -2 c22 -8 40 6 58 0" fill="none" stroke="#2A8F7E" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <div class="wrap">
+      <div class="item"><strong>大连博岸科技有限公司</strong> · Dalian BOAN Technology Co., Ltd.</div>
+      <div class="item">先 AI in Business，再 AI for Business</div>
+      <div class="item">Technology is what we build with.<br>Humanity is what we build for.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="who">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Who we are</span>
+      <p class="about-lead" style="margin-top:22px">我们不做“看起来很 AI”的方案，<b>只交付自己先用过、并且验证有效的方法</b>。</p>
+    </div>
+    <div class="about-grid">
+      <article class="card reveal"><div class="num">01</div><h3>AI 原生，而非 AI 包装</h3><p>从组织方式到交付流程，都按 AI 能真正参与的前提来设计。人负责判断与验收，AI 负责把它做成。</p></article>
+      <article class="card reveal"><div class="num">02</div><h3>先自证，再对外</h3><p>先在自有的消费业务、品牌活动与商业设计里跑通，再把它整理成产品、流程与可验收模板，最后才对外承诺。</p></article>
+      <article class="card reveal"><div class="num">03</div><h3>技术服务于业务</h3><p>复用成熟工具与可商用开源项目，核查许可证、维护成本与数据权限。自研只放在真正差异化的地方。</p></article>
+    </div>
+    <div class="quote-band reveal">
+      <p>“以 AI 创造，以 AI 经营，以 AI 赋能；以人为本，向善而行。”</p>
+      <span>BOAN 使命 · 英文表述 Build with AI. Operate with AI. Amplify with AI. Nurture with Humanity.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section biz" id="biz">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>两条业务线，一个顺序</h2>
+      <p>先用 AI 经营好自己的生意（AI in Business），再把验证过的方法交付给企业（AI for Business）。顺序不能反。</p>
+    </div>
+    <div class="biz-grid">
+      <article class="biz-card reveal">
+        <span class="biz-tag">AI in Business</span>
+        <h3>在自己的生意里，<br>把 AI 用成日常</h3>
+        <p class="biz-desc">自有品牌与线下场景，是我们最真实的试验场。所有对外的方法，都先在这里跑过一遍。</p>
+        <ul class="biz-list">
+          <li>泊岸·造梦空间：滨海手作与文创体验场景</li>
+          <li>品牌与商业设计：IP 衍生、文创产品、像素化图纸</li>
+          <li>活动策划与现场执行：商场、银行、品牌联名</li>
+          <li>内容与融媒体：图文、短视频、口播脚本</li>
+        </ul>
+        <div class="biz-note">泊岸·造梦空间为筹备中的首个消费场景，场地条款与开业时间待确认。</div>
+      </article>
+      <article class="biz-card biz-card--dark reveal">
+        <span class="biz-tag">AI for Business</span>
+        <h3>把跑通的方法，<br>交付给企业</h3>
+        <p class="biz-desc">面向大连及高新区的制造业、外企与科研院所，从诊断开始，落到能验收的交付件。</p>
+        <ul class="biz-list">
+          <li>企业 AI 应用诊断与转型规划</li>
+          <li>Agent 与自动化工作流搭建</li>
+          <li>企业知识库与检索增强</li>
+          <li>系统集成、小程序与 SaaS 工具</li>
+          <li>培训、交付与后续运维</li>
+        </ul>
+        <div class="biz-note">具体范围、报价与交付周期，按项目单独确认后执行。</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section poam" id="poam">
+  <div class="wrap poam-grid">
+    <div class="reveal">
+      <span class="eyebrow">Owned scenario</span>
+      <h2>泊岸·造梦空间<br><em>我们的第一个真实验证场</em></h2>
+      <p>这是 BOAN 旗下首个在筹备的消费场景：把滨海空间、原创拼豆与手作 DIY、文创与轻餐饮放在一起，用来验证情侣、家庭、游客与研学的真实需求。</p>
+      <p>它既是生意，也是研发现场——图纸算法、门店流程、AI 生图与人工修图的分工，都先在这里被顾客检验一遍。</p>
+      <div class="chips">
+        <span class="chip">原创拼豆图纸</span><span class="chip">手作 DIY</span><span class="chip">文创周边</span><span class="chip">轻餐饮</span><span class="chip">亲子与研学</span>
+      </div>
+      <div class="status"><i></i>状态：筹备中 · 场地与开业时间待确认</div>
+    </div>
+    <div class="pixel-sea reveal" aria-hidden="true" id="pixelSea"></div>
+  </div>
+</section>
+
+<section class="section method" id="method">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>三步：先验证，再产品化，最后才交付</h2>
+      <p>我们不用 PPT 证明能力，用已经发生的事和可以复查的证据证明。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="no">STEP 01</div><h3>在自己的业务里验证</h3><p>先看 AI 有没有真的改善<em>质量、时间或成本</em>。没改善的，不写进对外方案。</p></div>
+      <div class="step reveal"><div class="no">STEP 02</div><h3>把有效方法产品化</h3><p>整理成流程、模板、可验收的交付件，让同样的结果可以被别人重复做出来。</p></div>
+      <div class="step reveal"><div class="no">STEP 03</div><h3>对企业交付并留证据</h3><p>按项目定范围、定验收点、定负责人。交付时给出<em>可复查的记录</em>，而不是只有结论。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section about-s" id="about">
+  <div class="wrap about-s-grid">
+    <div class="reveal">
+      <span class="eyebrow">Founder</span>
+      <h2 style="margin-top:18px">从汽车研发，<br>到 AI 创业</h2>
+      <p>我是邹馨文，Sean，BOAN 博岸科技创始人。在 UMass Amherst 学电子工程，之后在华晨宝马做车辆研发测试——搭试验、改流程、做数据分析和预算协调，这些训练现在都用在把模糊的业务需求拆成可验证的任务上。</p>
+      <p>现在做的，是把 AI 真正放进生意里：能用的留下，不能用的诚实说不能用。</p>
+      <div class="facts">
+        <div class="fact"><span>公司</span><span>大连博岸科技有限公司（OPC 起步）</span></div>
+        <div class="fact"><span>所在地</span><span>辽宁 · 大连（高新区）</span></div>
+        <div class="fact"><span>关注</span><span>AI in Business · AI for Business · 大连本地交付</span></div>
+      </div>
+      <div class="sign">“不求事事第一，但求处处都能好一点。”<br>“承认差距，虚心追赶，持续积累。”</div>
+    </div>
+    <div class="mini-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 300 340" xmlns="http://www.w3.org/2000/svg">
+        <path d="M150 26 L182 62 H118 Z" fill="#D5B16D" opacity=".9"/>
+        <rect x="132" y="62" width="36" height="18" fill="#F8F6F1" opacity=".9"/>
+        <circle cx="150" cy="70" r="6" fill="#D5B16D"/>
+        <path d="M126 80 h48 l8 168 h-64 z" fill="#F8F6F1" opacity=".82"/>
+        <g fill="#0B202C" opacity=".5"><rect x="128" y="122" width="44" height="12"/><rect x="126" y="182" width="48" height="12"/></g>
+        <path d="M96 262 q28 -16 54 -16 q30 0 58 16 q-30 10 -58 10 q-28 0 -54 -10z" fill="#16303C"/>
+        <path d="M22 292 c34 -20 64 8 96 -6 c34 -14 60 10 92 -2 c26 -10 48 8 70 -2" fill="none" stroke="#2A8F7E" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+        <path d="M46 320 c30 -16 58 6 88 -4 c30 -12 56 8 86 0" fill="none" stroke="#2A8F7E" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>如果你有一个<em>还没被 AI 解决的场景</em>，<br>我们可以先聊一次</h2>
+      <p>第一次沟通不收费，也不做方案推销。我们只确认三件事：问题是否真实、边界在哪、值不值得做。</p>
+      <div class="contact-list">
+        <div class="c-item"><b>公司</b><span>大连博岸科技有限公司</span></div>
+        <div class="c-item"><b>区域</b><span>辽宁 · 大连（高新区）</span></div>
+        <div class="c-item"><b>商务</b><span class="slot">邮箱待补充</span></div>
+        <div class="c-item"><b>状态</b><span>工作日回复 · 项目按范围单独报价</span></div>
+      </div>
+    </div>
+    <aside class="contact-card reveal">
+      <h3>适合先找我们的情况</h3>
+      <ul>
+        <li>团队已经在用 AI，但产出不稳定、无法复用</li>
+        <li>想把某个具体环节（客服、知识库、报表、内容）自动化</li>
+        <li>需要有人把需求拆成可验收的小步，而不是一份大方案</li>
+        <li>在大连本地，希望找能到场沟通与交付的协作者</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>© 2026 大连博岸科技有限公司 · BOAN</div>
+    <div>Build with AI. Operate with AI. Amplify with AI. Nurture with Humanity.</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var sea = document.getElementById('pixelSea');
+  if (!sea) return;
+  var cols = 16, rows = 10;
+  for (var y = 0; y < rows; y++) {
+    for (var x = 0; x < cols; x++) {
+      var s = document.createElement('span');
+      var crest = 3 + Math.round(2 * Math.sin((x / cols) * Math.PI * 2.2 + 1.1));
+      if (y > crest) {
+        var depth = (y - crest) / (rows - crest);
+        s.className = 'on-e';
+        s.style.opacity = String(0.35 + depth * 0.65);
+        if (depth > 0.45 && (x * 4 + y * 9) % 23 === 0) { s.className = 'on-g'; s.style.opacity = '.8'; }
+      } else if (y === crest) {
+        s.className = 'on-foam';
+        s.style.opacity = String(0.5 + 0.5 * Math.abs(Math.sin((x / cols) * Math.PI * 3)));
+      }
+      sea.appendChild(s);
+    }
+  }
+})();
+(function () {
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
